@@ -1,1 +1,1 @@
-var siteOpen = true;
+var siteOpen = false;
